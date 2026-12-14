@@ -1,0 +1,9 @@
+{
+  "name": "earup",
+  "private": true,
+  "description": "Uniquement pour lancer le banc d'essai : npm.cmd run verif. L'app n'a ni build ni dépendance.",
+  "scripts": {
+    "verif": "node outils/verif.js",
+    "banc": "node outils/banc.js"
+  }
+}
