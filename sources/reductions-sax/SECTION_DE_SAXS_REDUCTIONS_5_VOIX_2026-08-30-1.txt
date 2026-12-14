@@ -1,0 +1,949 @@
+SECTION DE SAXS — RÉDUCTIONS DES ACCORDS À 6/7 SONS
+État de travail au 2026-08-30
+
+PRINCIPE
+
+Option 1 — section autonome : cinq saxophones, fondamentale incluse dans le voicing.
+Option 2 — basse séparée : fondamentale jouée par la contrebasse, cinq autres notes aux saxophones.
+Dans l'option 2, la barre verticale sépare la contrebasse des cinq saxophones.
+Les espacements sont contrôlés à l'intérieur de la section de saxophones.
+Les intervalles de 13 demi-tons sont évités lorsqu'ils produisent une 9b accidentelle.
+Ils sont autorisés lorsque la 9b appartient explicitement à la nature de l'accord.
+
+Toute base ou distribution marquée VALIDÉE est verrouillée.
+
+========================================================================
+13b9#11 — VALIDÉ
+Notes complètes : C E G Bb Db F# A
+========================================================================
+
+OPTION 1 — CINQ SAXOPHONES, FONDAMENTALE INCLUSE
+Notes conservées : C Bb Db F# A
+Notes supprimées : E (3ce), G (5te)
+
+[bases validées]
+C3 Bb3 Db4 F#4 A4
+C3 A3 Bb3 Db4 F#4
+
+[distributions validées]
+C3 Bb3 F#4 A4 Db5
+C3 F#3 A3 Bb3 Db4
+C3 F#3 Bb3 Db4 A4
+C3 Db3 F#3 A3 Bb3
+C3 Db3 Bb3 F#4 A4
+C3 F#3 Bb3 A4 Db5
+C3 Bb3 Db4 A4 F#5
+C3 F#3 Db4 Bb4 A5
+
+OPTION 2 — CONTREBASSE + CINQ SAXOPHONES
+Contrebasse : C
+Notes des saxophones : E Bb Db F# A
+Note supprimée de l'accord complet : G (5te)
+
+[bases validées]
+C2 | E3 Bb3 Db4 F#4 A4
+C2 | Bb3 Db4 E4 F#4 A4
+
+[distributions validées]
+C2 | Bb3 E4 Db5 F#5 A5
+C2 | Bb3 E4 Db5 A5 F#6
+C2 | E3 Db4 Bb4 F#5 A5
+C2 | Bb3 E4 F#4 A4 Db5
+C2 | E4 Bb4 F#5 A5 Db6
+C2 | A3 Bb3 Db4 E4 F#4
+C2 | E4 F#4 Bb4 Db5 A5
+C2 | Db4 F#4 Bb4 E5 A5
+
+========================================================================
+m11 — VALIDÉ
+Notes complètes : C Eb G Bb D F
+========================================================================
+
+OPTION 1 — CINQ SAXOPHONES, FONDAMENTALE INCLUSE
+Notes conservées : C Eb Bb D F
+Note supprimée : G (5te)
+
+[bases validées]
+C3 Eb3 Bb3 D4 F4
+C3 Bb3 D4 Eb4 F4
+
+[distributions validées]
+C3 Bb3 Eb4 D5 F5
+C3 F3 Bb3 D4 Eb4
+C3 Bb3 F4 D5 Eb5
+C3 Eb3 Bb3 F4 D5
+
+OPTION 2 — CONTREBASSE + CINQ SAXOPHONES
+Contrebasse : C
+Notes des saxophones : Eb G Bb D F
+Aucune note autre que la fondamentale n'est supprimée.
+
+[bases validées]
+C2 | Eb3 G3 Bb3 D4 F4
+C2 | G3 Bb3 D4 Eb4 F4
+
+[distributions validées]
+C2 | Bb3 Eb4 G4 D5 F5
+C2 | Eb3 Bb3 G4 D5 F5
+C2 | G3 Eb4 Bb4 D5 F5
+C2 | Bb3 G4 Eb5 D6 F6
+C2 | F3 Bb3 D4 Eb4 G4
+C2 | Bb3 F4 D5 Eb5 G5
+C2 | Eb3 Bb3 F4 D5 G5
+C2 | Bb3 D4 Eb4 F4 G4
+C2 | G3 D4 Eb4 Bb4 F5
+C2 | Bb3 Eb4 G4 F5 D6
+C2 | G3 D4 Eb4 F4 Bb4
+
+========================================================================
+ø11 — VALIDÉ
+Notes complètes : C Eb Gb Bb D F
+========================================================================
+
+OPTION 1 — CINQ SAXOPHONES, FONDAMENTALE INCLUSE
+Notes conservées : C Eb Gb Bb F
+Note supprimée : D (9e)
+
+[bases validées]
+C3 Eb3 Gb3 Bb3 F4
+C3 Gb3 Bb3 Eb4 F4
+
+[distributions validées]
+C3 Bb3 Eb4 Gb4 F5
+C3 Eb3 Bb3 Gb4 F5
+C3 Gb3 Eb4 Bb4 F5
+C3 F3 Gb3 Bb3 Eb4
+C3 Bb3 F4 Gb4 Eb5
+C3 Eb3 Bb3 F4 Gb4
+C3 Bb3 Eb4 F4 Gb4
+C3 Gb3 Eb4 F4 Bb4
+
+OPTION 2 — CONTREBASSE + CINQ SAXOPHONES
+Contrebasse : C
+Notes des saxophones : Eb Gb Bb D F
+Aucune note autre que la fondamentale n'est supprimée.
+
+[bases validées]
+C2 | Eb3 Gb3 Bb3 D4 F4
+C2 | Gb3 Bb3 D4 Eb4 F4
+
+[distributions validées]
+C2 | Bb3 Eb4 Gb4 D5 F5
+C2 | Eb3 Bb3 Gb4 D5 F5
+C2 | Gb3 Eb4 Bb4 D5 F5
+C2 | Bb3 Gb4 Eb5 D6 F6
+C2 | F3 Gb3 Bb3 D4 Eb4
+C2 | Bb3 F4 Gb4 D5 Eb5
+C2 | Eb3 Bb3 F4 Gb4 D5
+C2 | Bb3 D4 Eb4 F4 Gb4
+C2 | Gb3 D4 Eb4 Bb4 F5
+C2 | Bb3 Eb4 Gb4 F5 D6
+C2 | Gb3 D4 Eb4 F4 Bb4
+
+========================================================================
+Δ9#11 / Maj9#11 — VALIDÉ
+Notes complètes : C E G B D F#
+========================================================================
+
+OPTION 1 — CINQ SAXOPHONES, FONDAMENTALE INCLUSE
+Notes conservées : C E B D F#
+Note supprimée : G (5te)
+
+[bases validées]
+C3 E3 F#3 B3 D4
+C3 B3 E4 F#4 D5
+
+[distributions validées]
+C3 E3 B3 F#4 D5
+C3 B3 D4 E4 F#4
+C3 E3 B3 D4 F#4
+C3 B3 E4 D5 F#5
+
+OPTION 2 — CONTREBASSE + CINQ SAXOPHONES
+Contrebasse : C
+Notes des saxophones : E G B D F#
+Aucune note autre que la fondamentale n'est supprimée.
+
+[bases validées]
+C2 | E3 G3 B3 D4 F#4
+C2 | G3 B3 D4 E4 F#4
+
+[distributions validées]
+C2 | G3 D4 E4 F#4 B4
+C2 | B3 D4 E4 G4 F#5
+C2 | E3 B3 D4 G4 F#5
+C2 | G3 B3 E4 D5 F#5
+C2 | G3 B3 F#4 D5 E5
+C2 | G3 D4 F#4 B4 E5
+C2 | G3 D4 E4 B4 F#5
+
+========================================================================
+7sus4b9b13 — VALIDÉ
+Notes complètes : C F G Bb Db Ab
+========================================================================
+
+OPTION 1 — CINQ SAXOPHONES, FONDAMENTALE INCLUSE
+Notes conservées : C F G Db Ab
+Note supprimée : Bb (7e mineure)
+Décision manuelle explicite : conserver G afin que Ab reste entendu comme b13 et supprimer la 7e mineure.
+
+[bases validées]
+C3 F3 Ab3 Db4 G4
+C3 Ab3 Db4 F4 G4
+La seconde base utilise l'ordre ascendant F4–G4, validé explicitement pour la section de saxophones.
+
+[distributions validées]
+Aucune distribution autonome supplémentaire : toutes les autres réductions dépassent l'octave entre deux voix adjacentes.
+
+OPTION 2 — CONTREBASSE + CINQ SAXOPHONES
+Contrebasse : C
+Notes des saxophones : F G Bb Db Ab
+Aucune note autre que la fondamentale n'est supprimée.
+
+[bases validées]
+C2 | F3 Ab3 Bb3 Db4 G4
+C2 | Bb3 Db4 F4 G4 Ab4
+La seconde base utilise l'ordre ascendant G4–Ab4, validé explicitement pour la section de saxophones.
+
+[distributions validées]
+C2 | Bb3 F4 Ab4 Db5 G5
+C2 | F3 Bb3 Ab4 Db5 G5
+C2 | Ab3 Bb3 Db4 F4 G4
+C2 | Bb3 Ab4 Db5 G5 F6
+La troisième distribution utilise l'ordre ascendant F4–G4, validé explicitement pour la section de saxophones.
+
+========================================================================
+m13 — SECTION UNIQUE — VALIDÉ
+Sources fusionnées : C Eb Bb D F A / C Eb G Bb D F A
+========================================================================
+
+OPTION 1 — CINQ SAXOPHONES, FONDAMENTALE INCLUSE
+Notes conservées : C Eb Bb D A
+Note supprimée : F (11e)
+
+[bases validées]
+C3 Eb3 A3 Bb3 D4
+C3 Bb3 D4 Eb4 A4
+
+[bases supplémentaires validées — source 7 sons complet]
+C3 Eb3 Bb3 D4 A4
+C3 Bb3 Eb4 A4 D5
+
+[distributions validées]
+C3 Bb3 Eb4 A4 D5
+C3 Eb3 Bb3 A4 D5
+
+[distribution supplémentaire validée — source 7 sons complet]
+C3 Bb3 Eb4 D5 A5
+
+OPTION 2 — CONTREBASSE + CINQ SAXOPHONES
+Contrebasse : C
+Notes des saxophones : Eb Bb D F A
+Aucune note autre que la fondamentale n'est supprimée.
+
+[bases validées]
+C2 | Eb3 A3 Bb3 D4 F4
+C2 | Bb3 D4 Eb4 F4 A4
+
+[bases supplémentaires validées — source 7 sons complet]
+C2 | Eb3 Bb3 D4 F4 A4
+C2 | Bb3 Eb4 F4 A4 D5
+
+[distributions validées]
+C2 | Bb3 Eb4 A4 D5 F5
+C2 | Eb3 Bb3 F4 A4 D5
+C2 | F3 Bb3 D4 Eb4 A4
+C2 | Bb3 F4 D5 Eb5 A5
+C2 | Eb3 Bb3 F4 D5 A5
+La deuxième distribution utilise l'ordre ascendant F4–A4, validé explicitement pour la section de saxophones.
+
+[distributions supplémentaires validées — source 7 sons complet]
+C2 | Bb3 Eb4 D5 F5 A5
+C2 | F3 Bb3 Eb4 D5 A5
+
+========================================================================
+m9b6 — VALIDÉ
+Notes complètes : C Eb G Bb D Ab
+========================================================================
+
+OPTION 1 — CINQ SAXOPHONES, FONDAMENTALE INCLUSE
+Notes conservées : C Eb Bb D Ab
+Note supprimée : G (5te)
+
+[bases validées]
+C3 Eb3 Ab3 Bb3 D4
+C3 Bb3 D4 Eb4 Ab4
+
+[distributions validées]
+C3 Ab3 Eb4 Bb4 D5
+C3 Bb3 Eb4 Ab4 D5
+C3 Bb3 Ab4 Eb5 D6
+C3 Eb3 Bb3 Ab4 D5
+C3 Eb3 D4 Bb4 Ab5
+
+OPTION 2 — CONTREBASSE + CINQ SAXOPHONES
+Contrebasse : C
+Notes des saxophones : Eb G Bb D Ab
+Aucune note autre que la fondamentale n'est supprimée.
+
+[bases validées]
+C2 | Eb3 Ab3 Bb3 D4 G4
+C2 | Bb3 D4 Eb4 G4 Ab4
+
+[distributions validées]
+C2 | Ab3 Eb4 G4 Bb4 D5
+C2 | Bb3 Eb4 Ab4 D5 G5
+C2 | Bb3 Ab4 Eb5 G5 D6
+
+========================================================================
+m11b6 — VALIDÉ
+Notes complètes : C Eb G Bb D F Ab
+========================================================================
+
+OPTION 1 — CINQ SAXOPHONES, FONDAMENTALE INCLUSE
+Notes conservées : C Eb Bb F Ab
+Notes supprimées : G (5te), D (9e)
+
+[bases validées]
+C3 Eb3 Ab3 Bb3 F4
+C3 F3 Ab3 Bb3 Eb4
+
+[distributions validées]
+C3 Ab3 Eb4 F4 Bb4
+C3 Ab3 Bb3 Eb4 F4
+
+OPTION 2 — CONTREBASSE + CINQ SAXOPHONES
+Contrebasse : C
+Notes des saxophones : Eb Bb D F Ab
+Note supprimée : G (5te)
+
+[bases validées]
+C2 | Eb3 Ab3 Bb3 D4 F4
+C2 | F3 Ab3 Bb3 Eb4 D5
+
+[distributions validées]
+C2 | Ab3 Eb4 F4 Bb4 D5
+C2 | Ab3 Bb3 Eb4 F4 D5
+
+========================================================================
+m9#11 — VALIDÉ
+Notes complètes : C Eb G Bb D F#
+========================================================================
+
+OPTION 1 — CINQ SAXOPHONES, FONDAMENTALE INCLUSE
+Notes conservées : C Eb G D F#
+Note supprimée : Bb (7e mineure)
+Décision manuelle explicite : conserver G et D afin que F# reste clairement entendu comme #11.
+
+[bases validées]
+C3 Eb3 G3 D4 F#4
+C3 G3 D4 Eb4 F#4
+
+[distribution validée]
+C3 G3 Eb4 D5 F#5
+
+OPTION 2 — CONTREBASSE + CINQ SAXOPHONES
+Contrebasse : C
+Notes des saxophones : Eb G Bb D F#
+Aucune note autre que la fondamentale n'est supprimée.
+
+[bases validées]
+C2 | Eb3 G3 Bb3 D4 F#4
+C2 | G3 Bb3 D4 Eb4 F#4
+
+[distributions validées]
+C2 | Bb3 Eb4 G4 D5 F#5
+C2 | Eb3 Bb3 G4 D5 F#5
+C2 | G3 Eb4 Bb4 D5 F#5
+C2 | Bb3 G4 Eb5 D6 F#6
+
+========================================================================
+13b9 — VALIDÉ
+Notes complètes : C E G Bb Db A
+========================================================================
+
+OPTION 1 — CINQ SAXOPHONES, FONDAMENTALE INCLUSE
+Notes conservées : C E Bb Db A
+Note supprimée : G (5te)
+
+[bases validées]
+C3 Bb3 Db4 E4 A4
+C3 E3 A3 Bb3 Db4
+
+[distributions validées]
+C3 E3 Bb3 Db4 A4
+C3 Bb3 E4 A4 Db5
+C3 Bb3 A4 Db5 E5
+
+OPTION 2 — CONTREBASSE + CINQ SAXOPHONES
+Contrebasse : C
+Notes des saxophones : E G Bb Db A
+Aucune note autre que la fondamentale n'est supprimée.
+
+[bases validées]
+C2 | G3 Bb3 Db4 E4 A4
+C2 | E3 G3 A3 Bb3 Db4
+
+[distributions validées]
+C2 | E3 G3 Bb3 Db4 A4
+C2 | E3 Bb3 G4 Db5 A5
+C2 | G3 Bb3 E4 A4 Db5
+C2 | Bb3 G4 A4 Db5 E5
+C2 | G3 Db4 E4 Bb4 A5
+C2 | G3 E4 Bb4 Db5 A5
+C2 | Bb3 Db4 E4 A4 G5
+
+========================================================================
+13#11 — NATURE UNIQUE — VALIDÉ
+Sources fusionnées : C E Bb D F# A / C E G Bb D F# A
+========================================================================
+
+OPTION 1 — CINQ SAXOPHONES, FONDAMENTALE INCLUSE
+Notes conservées : C E Bb F# A
+Notes supprimées : G (5te), D (9e)
+
+[bases validées]
+C3 E3 Bb3 F#4 A4
+C3 Bb3 E4 F#4 A4
+
+[distributions validées]
+C3 E3 Bb3 A4 F#5
+C3 Bb3 F#4 E5 A5
+C3 F#3 Bb3 A4 E5
+C3 E3 A3 Bb3 F#4
+C3 Bb3 E4 A4 F#5
+
+OPTION 2 — CONTREBASSE + CINQ SAXOPHONES
+Contrebasse : C
+Notes des saxophones : E Bb D F# A
+Note supprimée : G (5te)
+
+[bases validées]
+C2 | E3 Bb3 D4 F#4 A4
+C2 | Bb3 D4 E4 F#4 A4
+
+[distributions validées]
+C2 | Bb3 E4 F#4 A4 D5
+C2 | E3 D4 Bb4 F#5 A5
+C2 | E3 Bb3 A4 D5 F#5
+C2 | Bb3 F#4 D5 E5 A5
+C2 | F#3 Bb3 D4 A4 E5
+C2 | E3 A3 Bb3 D4 F#4
+C2 | Bb3 F#4 D5 A5 E6
+C2 | Bb3 F#4 E5 D6 A6
+C2 | Bb3 E4 D5 F#5 A5
+C2 | Bb3 E4 D5 A5 F#6
+C2 | Bb3 E4 A4 D5 F#5
+
+========================================================================
+Maj13sus2#11 — VALIDÉ
+Notes complètes : C D G B F# A
+========================================================================
+
+OPTION 1 — CINQ SAXOPHONES, FONDAMENTALE INCLUSE
+Notes conservées : C D B F# A
+Note supprimée : G (5te)
+
+[bases validées]
+C3 D3 B3 F#4 A4
+C3 B3 D4 F#4 A4
+
+[distributions validées]
+C3 F#3 A3 B3 D4
+C3 F#3 B3 D4 A4
+C3 B3 F#4 D5 A5
+C3 D3 F#3 A3 B3
+C3 F#3 D4 A4 B4
+C3 F#3 D4 B4 A5
+C3 B3 D4 A4 F#5
+C3 B3 F#4 A4 D5
+
+OPTION 2 — CONTREBASSE + CINQ SAXOPHONES
+Contrebasse : C
+Notes des saxophones : D G B F# A
+Aucune note autre que la fondamentale n'est supprimée.
+
+[bases validées]
+C2 | D3 G3 B3 F#4 A4
+C2 | G3 B3 D4 F#4 A4
+
+[distributions validées]
+C2 | G3 D4 B4 F#5 A5
+C2 | D3 B3 G4 F#5 A5
+C2 | B3 D4 G4 A4 F#5
+C2 | G3 B3 F#4 A4 D5
+C2 | B3 G4 D5 A5 F#6
+C2 | D3 G3 F#4 B4 A5
+
+========================================================================
+m13Δ7 — VALIDÉ
+Notes complètes : C Eb G B D F A
+========================================================================
+
+OPTION 1 — CINQ SAXOPHONES, FONDAMENTALE INCLUSE
+Notes conservées : C Eb B D A
+Notes supprimées : G (5te), F (11e)
+
+[bases validées]
+C3 Eb3 B3 D4 A4
+C3 B3 D4 Eb4 A4
+
+[distributions validées]
+C3 B3 Eb4 D5 A5
+C3 A3 Eb4 B4 D5
+
+OPTION 2 — CONTREBASSE + CINQ SAXOPHONES
+Contrebasse : C
+Notes des saxophones : Eb B D F A
+Note supprimée : G (5te)
+
+[bases validées]
+C2 | Eb3 B3 D4 F4 A4
+C2 | B3 D4 Eb4 F4 A4
+
+[distributions validées]
+C2 | Eb4 B4 D5 F5 A5
+C2 | B3 Eb4 D5 A5 F6
+C2 | D4 Eb4 A4 B4 F5
+C2 | A3 Eb4 F4 B4 D5
+C2 | Eb3 A3 F4 B4 D5
+C2 | Eb3 B3 D4 A4 F5
+
+========================================================================
+m13#11 — VALIDÉ
+Notes complètes : C Eb G Bb D F# A
+========================================================================
+
+OPTION 1 — CINQ SAXOPHONES, FONDAMENTALE INCLUSE
+Notes conservées : C Eb G F# A
+Notes supprimées : Bb (7e mineure), D (9e)
+Décision manuelle explicite : conserver G (5te) afin d'éviter une couleur de demi-diminué.
+
+[bases validées]
+C3 Eb3 G3 F#4 A4
+C3 G3 Eb4 F#4 A4
+
+[distributions validées]
+C3 A3 Eb4 F#4 G4
+C3 G3 F#4 Eb5 A5
+C3 G3 F#4 A4 Eb5
+C3 G3 A3 F#4 Eb5
+C3 G3 A3 Eb4 F#4
+
+OPTION 2 — CONTREBASSE + CINQ SAXOPHONES
+Contrebasse : C
+Notes des saxophones : Eb G D F# A
+Note supprimée : Bb (7e mineure)
+Décision manuelle explicite : conserver G (5te).
+
+[bases validées]
+C2 | Eb3 G3 D4 F#4 A4
+C2 | G3 D4 Eb4 F#4 A4
+
+[distributions validées]
+C2 | Eb4 G4 D5 F#5 A5
+C2 | G3 Eb4 D5 A5 F#6
+C2 | Eb4 F#4 G4 A4 D5
+C2 | G3 Eb4 F#4 A4 D5
+C2 | A3 D4 Eb4 F#4 G4
+C2 | A3 Eb4 D5 G5 F#6
+
+========================================================================
+Δ13#11 — VALIDÉ
+Notes complètes : C E G B D F# A
+========================================================================
+
+OPTION 1 — CINQ SAXOPHONES, FONDAMENTALE INCLUSE
+Notes conservées : C E B F# A
+Notes supprimées : G (5te), D (9e)
+
+[bases validées]
+C3 E3 B3 F#4 A4
+C3 B3 E4 F#4 A4
+
+[distributions validées]
+Aucune distribution autonome supplémentaire admissible issue des six positions sources.
+
+OPTION 2 — CONTREBASSE + CINQ SAXOPHONES
+Contrebasse : C
+Notes des saxophones : E B D F# A
+Note supprimée : G (5te)
+
+[bases validées]
+C2 | E3 B3 D4 F#4 A4
+C2 | B3 D4 E4 F#4 A4
+
+[distributions validées]
+C2 | B3 E4 D5 F#5 A5
+C2 | B3 E4 D5 A5 F#6
+C2 | D4 A4 E5 B5 F#6
+C2 | D4 F#4 A4 B4 E5
+
+========================================================================
+7b9b13 — VALIDÉ
+Notes complètes : C E G Bb Db Ab
+========================================================================
+
+OPTION 1 — CINQ SAXOPHONES, FONDAMENTALE INCLUSE
+Notes conservées : C E Bb Db Ab
+Note supprimée : G (5te)
+Adaptation validée : Db placé en Db3 afin d'éviter l'intervalle C3–Db4 de 13 demi-tons présent dans les réductions directes des bases sources.
+
+[bases validées]
+C3 Db3 E3 Ab3 Bb3
+C3 Db3 Ab3 Bb3 E4
+
+[distributions validées]
+C3 Bb3 E4 Ab4 Db5
+C3 E3 Bb3 Ab4 Db5
+C3 Bb3 E4 Db5 Ab5
+C3 Ab3 E4 Bb4 Db5
+C3 Bb3 Ab4 E5 Db6
+
+OPTION 2 — CONTREBASSE + CINQ SAXOPHONES
+Contrebasse : C
+Notes des saxophones : E G Bb Db Ab
+Aucune note autre que la fondamentale n'est supprimée.
+
+[bases validées]
+C2 | E3 Ab3 Bb3 Db4 G4
+C2 | Ab3 Bb3 Db4 E4 G4
+
+[distributions validées]
+C2 | Bb3 E4 Ab4 Db5 G5
+C2 | Bb3 Db4 E4 Ab4 G5
+C2 | Db4 E4 Ab4 Bb4 G5
+C2 | E3 Db4 Ab4 Bb4 G5
+C2 | E3 Ab3 Db4 G4 Bb4
+C2 | Ab3 Db4 G4 Bb4 E5
+C2 | Ab3 Db4 G4 E5 Bb5
+
+[position source écartée sans modification]
+C3 Ab3 Db4 Bb3 G4 E5
+Motif : ordre non ascendant Db4–Bb3 ; la ligne reste conservée exactement dans la source manuelle.
+
+========================================================================
+13 — VALIDÉ
+Notes complètes : C E G Bb D A
+========================================================================
+
+OPTION 1 — CINQ SAXOPHONES, FONDAMENTALE INCLUSE
+Notes conservées : C E Bb D A
+Note supprimée : G (5te)
+
+[bases validées]
+C3 Bb3 D4 E4 A4
+C3 E3 A3 Bb3 D4
+
+[distributions validées]
+C3 E3 Bb3 D4 A4
+C3 Bb3 E4 A4 D5
+C3 Bb3 A4 D5 E5
+
+OPTION 2 — CONTREBASSE + CINQ SAXOPHONES
+Contrebasse : C
+Notes des saxophones : E G Bb D A
+Aucune note autre que la fondamentale n'est supprimée.
+
+[bases validées]
+C2 | G3 Bb3 D4 E4 A4
+C2 | E3 G3 A3 Bb3 D4
+
+[distributions validées]
+C2 | E3 G3 Bb3 D4 A4
+C2 | E3 Bb3 G4 D5 A5
+C2 | G3 Bb3 E4 A4 D5
+C2 | Bb3 G4 A4 D5 E5
+C2 | G3 D4 E4 Bb4 A5
+C2 | G3 E4 Bb4 D5 A5
+C2 | Bb3 D4 E4 A4 G5
+
+========================================================================
+7b9#11 — VALIDÉ
+Notes complètes : C E G Bb Db F#
+========================================================================
+
+OPTION 1 — CINQ SAXOPHONES, FONDAMENTALE INCLUSE
+Notes conservées : C E Bb Db F#
+Note supprimée : G (5te)
+
+[bases validées]
+C3 E3 F#3 Bb3 Db4
+C3 Bb3 E4 F#4 Db5
+C3 F#3 Bb3 Db4 E4
+
+[distributions validées]
+C3 E3 Bb3 F#4 Db5
+C3 Bb3 Db4 E4 F#4
+C3 E3 Bb3 Db4 F#4
+C3 Bb3 E4 Db5 F#5
+C3 Bb3 F#4 E5 Db6
+C3 F#3 Db4 E4 Bb4
+
+OPTION 2 — CONTREBASSE + CINQ SAXOPHONES
+Contrebasse : C
+Notes des saxophones : E G Bb Db F#
+Aucune note autre que la fondamentale n'est supprimée.
+
+[bases validées]
+C2 | E3 G3 Bb3 Db4 F#4
+C2 | G3 E4 F#4 Bb4 Db5
+
+[distributions validées]
+C2 | G3 E4 F#4 Db5 Bb5
+C2 | E3 Bb3 Db4 G4 F#5
+C2 | G3 Bb3 F#4 Db5 E5
+C2 | E3 Bb3 G4 Db5 F#5
+
+========================================================================
+7#9b13 — VALIDÉ
+Notes complètes : C E G Bb D# Ab
+========================================================================
+
+OPTION 1 — CINQ SAXOPHONES, FONDAMENTALE INCLUSE
+Notes conservées : C E Bb D# Ab
+Note supprimée : G (5te)
+
+[bases validées]
+C3 E3 Ab3 Bb3 D#4
+C3 Bb3 E4 Ab4 D#5
+C3 Bb3 D#4 E4 Ab4
+
+[distributions validées]
+C3 E3 Bb3 Ab4 D#5
+C3 E3 Bb3 D#4 Ab4
+C3 Bb3 E4 D#5 Ab5
+C3 Ab3 D#4 E4 Bb4
+C3 Ab3 E4 Bb4 D#5
+C3 Bb3 Ab4 E5 D#6
+
+OPTION 2 — CONTREBASSE + CINQ SAXOPHONES
+Contrebasse : C
+Notes des saxophones : E G Bb D# Ab
+Aucune note autre que la fondamentale n'est supprimée.
+
+[bases validées]
+C2 | E3 Ab3 D#4 G4 Bb4
+C2 | E3 D#4 Ab4 Bb4 G5
+C2 | E3 G3 Ab3 Bb3 D#4
+C2 | G3 Bb3 D#4 E4 Ab4
+
+[distributions validées]
+C2 | E3 D#4 Bb4 Ab5 G6
+C2 | Ab3 E4 G4 Bb4 D#5
+C2 | Ab3 E4 Bb4 G5 D#6
+C2 | Bb3 E4 Ab4 D#5 G5
+
+========================================================================
+Δ13 / Maj13 — VALIDÉ
+Notes complètes : C E G B D A
+========================================================================
+
+OPTION 1 — CINQ SAXOPHONES, FONDAMENTALE INCLUSE
+Notes conservées : C E B D A
+Note supprimée : G (5te)
+
+[bases validées]
+C3 E3 B3 D4 A4
+C3 B3 D4 E4 A4
+C3 E3 A3 B3 D4
+
+[distributions validées]
+C3 B3 E4 D5 A5
+C3 B3 E4 A4 D5
+C3 B3 A4 D5 E5
+
+OPTION 2 — CONTREBASSE + CINQ SAXOPHONES
+Contrebasse : C
+Notes des saxophones : E G B D A
+Aucune note autre que la fondamentale n'est supprimée.
+
+[bases validées]
+C2 | E3 G3 B3 D4 A4
+C2 | G3 B3 D4 E4 A4
+
+[distributions validées]
+C2 | B3 E4 G4 D5 A5
+C2 | E3 B3 G4 D5 A5
+C2 | G3 B3 E4 A4 D5
+C2 | B3 G4 A4 D5 E5
+C2 | G3 D4 E4 B4 A5
+C2 | G3 E4 B4 D5 A5
+C2 | B3 D4 E4 A4 G5
+
+========================================================================
+Δ9b6 / Maj9b6 — VALIDÉ
+Notes complètes : C E G Ab B D
+========================================================================
+
+OPTION 1 — CINQ SAXOPHONES, FONDAMENTALE INCLUSE
+Notes conservées : C E G Ab D
+Note supprimée : B (7e majeure)
+Décision manuelle : G (5te juste) doit être conservé pour éviter une perception d'accord augmenté / #5.
+
+[bases validées]
+C3 E3 G3 Ab3 D4
+C3 E3 Ab3 D4 G4
+
+[distributions validées]
+C3 Ab3 D4 G4 E5
+C3 Ab3 E4 G4 D5
+
+OPTION 2 — CONTREBASSE + CINQ SAXOPHONES
+Contrebasse : C
+Notes des saxophones : E G Ab B D
+Aucune note autre que la fondamentale n'est supprimée.
+
+[bases validées]
+C2 | E3 G3 Ab3 B3 D4
+C2 | E3 Ab3 B3 D4 G4
+C2 | Ab3 B3 D4 E4 G4
+C2 | B3 D4 E4 Ab4 G5
+
+[distributions validées]
+C2 | B3 E4 G4 Ab4 D5
+C2 | E3 B3 G4 Ab4 D5
+C2 | Ab3 D4 G4 B4 E5
+C2 | Ab3 E4 B4 G5 D6
+C2 | Ab3 B3 E4 G4 D5
+C2 | E3 Ab3 D4 G4 B4
+C2 | E3 B3 Ab4 D5 G5
+
+========================================================================
+13sus4 — VALIDÉ
+Notes complètes : C F G Bb D A
+========================================================================
+
+OPTION 1 — CINQ SAXOPHONES, FONDAMENTALE INCLUSE
+Notes conservées : C F Bb D A
+Note supprimée : G (5te)
+
+[bases validées]
+C3 Bb3 D4 F4 A4
+C3 F3 A3 Bb3 D4
+
+[distributions validées]
+C3 F3 Bb3 D4 A4
+C3 Bb3 F4 A4 D5
+C3 Bb3 A4 F5 D6
+
+OPTION 2 — CONTREBASSE + CINQ SAXOPHONES
+Contrebasse : C
+Notes des saxophones : F G Bb D A
+Aucune note autre que la fondamentale n'est supprimée.
+
+[bases validées]
+C2 | G3 Bb3 D4 F4 A4
+C2 | F3 G3 A3 Bb3 D4
+C2 | F3 A3 Bb3 D4 G4
+
+[distributions validées]
+C2 | G3 F4 Bb4 D5 A5
+C2 | G3 F4 D5 Bb5 A6
+C2 | F3 G3 Bb3 D4 A4
+C2 | Bb3 F4 A4 D5 G5
+C2 | Bb3 A4 F5 D6 G6
+
+========================================================================
+13sus4b9 — VALIDÉ
+Notes complètes : C F G Bb Db A
+========================================================================
+
+OPTION 1 — CINQ SAXOPHONES, FONDAMENTALE INCLUSE
+Notes conservées : C F Bb Db A
+Note supprimée : G (5te)
+
+[bases validées]
+C3 Bb3 Db4 F4 A4
+C3 F3 A3 Bb3 Db4
+
+[distributions validées]
+C3 F3 Bb3 Db4 A4
+C3 Bb3 F4 A4 Db5
+C3 Bb3 A4 F5 Db6
+
+OPTION 2 — CONTREBASSE + CINQ SAXOPHONES
+Contrebasse : C
+Notes des saxophones : F G Bb Db A
+Aucune note autre que la fondamentale n'est supprimée.
+
+[bases validées]
+C2 | G3 Bb3 Db4 F4 A4
+C2 | F3 G3 A3 Bb3 Db4
+C2 | Bb3 Db4 F4 A4 G5
+
+[distributions validées]
+C2 | G3 F4 Bb4 Db5 A5
+C2 | G3 F4 Db5 Bb5 A6
+C2 | F3 G3 Bb3 Db4 A4
+C2 | Bb3 F4 A4 Db5 G5
+C2 | Bb3 A4 F5 Db6 G6
+
+========================================================================
+9#11 — VALIDÉ
+Notes complètes : C E G Bb D F#
+========================================================================
+
+OPTION 1 — CINQ SAXOPHONES, FONDAMENTALE INCLUSE
+Notes conservées : C E Bb D F#
+Note supprimée : G (5te)
+
+[bases validées]
+C3 E3 F#3 Bb3 D4
+C3 Bb3 E4 F#4 D5
+
+[distributions validées]
+C3 E3 Bb3 F#4 D5
+C3 Bb3 D4 E4 F#4
+C3 E3 Bb3 D4 F#4
+C3 Bb3 E4 D5 F#5
+C3 F#3 Bb3 E4 D5
+C3 Bb3 F#4 E5 D6
+
+OPTION 2 — CONTREBASSE + CINQ SAXOPHONES
+Contrebasse : C
+Notes des saxophones : E G Bb D F#
+Aucune note autre que la fondamentale n'est supprimée.
+
+[bases validées]
+C2 | E3 G3 Bb3 D4 F#4
+C2 | G3 Bb3 D4 E4 F#4
+
+[distributions validées]
+C2 | G3 D4 E4 F#4 Bb4
+C2 | Bb3 D4 E4 G4 F#5
+C2 | E3 Bb3 D4 G4 F#5
+C2 | G3 Bb3 E4 D5 F#5
+C2 | G3 Bb3 F#4 D5 E5
+C2 | G3 D4 F#4 Bb4 E5
+
+========================================================================
+REGISTRE
+========================================================================
+
+13b9#11 : bases et distributions validées dans les deux options.
+m11 : bases et distributions validées dans les deux options.
+ø11 : bases et distributions validées dans les deux options.
+Δ9#11 / Maj9#11 : bases et distributions validées dans les deux options.
+7sus4b9b13 : bases autonomes et option avec contrebasse validées ; aucune distribution autonome supplémentaire admissible.
+m13 : nature unique ; sources 6 et 7 sons fusionnées, bases et distributions validées dans les deux options.
+m9b6 : bases et distributions validées dans les deux options.
+m11b6 : bases et distributions validées dans les deux options.
+m9#11 : bases et distributions validées dans les deux options.
+13b9 : bases et distributions validées dans les deux options.
+13#11 : nature unique ; bases et distributions fusionnées validées dans les deux options.
+Maj13sus2#11 : bases et distributions validées dans les deux options.
+m13Δ7 : bases et distributions validées dans les deux options.
+m13#11 : bases et distributions validées dans les deux options ; G (5te) conservé et Bb (7e mineure) supprimé selon la décision manuelle.
+Δ13#11 : bases et distributions validées dans les deux options ; aucune distribution autonome supplémentaire admissible issue des positions sources.
+7b9b13 : bases et distributions validées dans les deux options ; Db abaissé en Db3 dans les bases autonomes pour éviter C3–Db4 à 13 demi-tons ; position source non ascendante conservée mais écartée sans réordonnancement.
+13 : bases et distributions validées dans les deux options.
+7b9#11 : bases et distributions validées dans les deux options ; les intervalles C–Db de 13 demi-tons sont autorisés car la 9b est constitutive de l'accord.
+7#9b13 : bases et distributions validées dans les deux options.
+Δ13 / Maj13 : bases et distributions validées dans les deux options.
+Δ9b6 / Maj9b6 : bases et distributions validées dans les deux options ; B (7e majeure) supprimé dans l'option autonome et G (5te juste) conservé.
+13sus4 : bases et distributions validées dans les deux options ; G (5te) supprimé uniquement dans l'option autonome.
+13sus4b9 : bases et distributions validées dans les deux options ; G (5te) supprimé uniquement dans l'option autonome.
+9#11 : bases et distributions validées dans les deux options ; deux positions sources écartées car elles dépassent l'octave entre deux saxophones.
+
+FIN DU JALON

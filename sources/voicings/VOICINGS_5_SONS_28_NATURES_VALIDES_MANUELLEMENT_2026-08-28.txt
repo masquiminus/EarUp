@@ -1,0 +1,294 @@
+VOICINGS À 5 SONS — 28 NATURES VALIDÉES MANUELLEMENT
+État verrouillé au 28 août 2026
+
+Un voicing par ligne. Les écritures sans octave explicite sont conservées exactement telles qu'elles ont été validées.
+
+### 01 — 9
+C3 E3 G3 Bb3 D4
+C3 Bb3 E4 G4 D5
+C3 E3 Bb3 G4 D5
+C3 Bb3 D4 E4 G4
+C3 E3 Bb3 D4 G4
+C3 Bb3 E4 D5 G5
+
+### 02 — Δ9
+C3 E3 G3 B3 D4
+C3 B3 E4 G4 D5
+C3 E3 B3 G4 D5
+C3 B3 D4 E4 G4
+C3 E3 B3 D4 G4
+C3 B3 E4 D5 G5
+
+### 03 — m9
+C3 Eb3 G3 Bb3 D4
+C3 Bb3 Eb4 G4 D5
+C3 Eb3 Bb3 G4 D5
+C3 Bb3 D4 Eb4 G4
+C3 Eb3 Bb3 D4 G4
+C3 Bb3 Eb4 D5 G5
+
+### 04 — m9Δ7
+C3 Eb3 G3 B3 D4
+C3 B3 Eb4 G4 D5
+C3 Eb3 B3 G4 D5
+C3 B3 D4 Eb4 G4
+C3 Eb3 B3 D4 G4
+C3 B3 Eb4 D5 G5
+
+### 05 — 7b9
+C3 E3 G3 Bb3 Db4
+C3 Bb3 E4 G4 Db5
+C3 E3 Bb3 G4 Db5
+C3 Bb3 Db4 E4 G4
+C3 E3 Bb3 Db4 G4
+C3 Bb3 E4 Db5 G5
+
+### 06 — 7#9
+C3 E3 G3 Bb3 D#4
+C3 Bb3 E4 G4 D#5
+C3 E3 Bb3 G4 D#5
+C3 Bb3 D#4 E4 G4
+C3 E3 Bb3 D#4 G4
+C3 Bb3 E4 D#5 G5
+
+### 07 — 7#11
+C3 E3 G3 Bb3 F#4
+C3 Bb3 E4 G4 F#5
+C3 E3 Bb3 G4 F#5
+C3 Bb3 E4 F#4 G4
+C G3 Bb3 E4 F#4
+C3 Bb3 G4 E5 F#5
+C3 Bb3 G4 F#5 E6
+
+### 08 — Δ7#11
+C3 E3 G3 B3 F#4
+C3 B3 E4 G4 F#5
+C3 E3 B3 G4 F#5
+C3 B3 E4 F#4 G4
+C G3 B3 E4 F#4
+C3 B3 G4 E5 F#5
+C3 B3 G4 F#5 E6
+
+### 09 — m7#11
+C3 Eb3 G3 Bb3 F#4
+C3 Bb3 Eb4 G4 F#5
+C3 Eb3 Bb3 G4 F#5
+C3 Bb3 Eb4 F#4 G4
+C G3 Bb3 Eb4 F#4
+C3 Bb3 G4 Eb5 F#5
+C3 Bb3 G4 F#5 Eb6
+
+### 10 — m6#11
+C3 Eb3 G3 A3 F#4
+C3 A3 Eb4 G4 F#5
+C3 Eb3 A3 G4 F#5
+C3 A3 Eb4 F#4 G4
+C G3 A3 Eb4 F#4
+C3 A3 G4 Eb5 F#5
+C3 A3 G4 F#5 Eb6
+
+### 11 — Δ7#9
+C3 E3 G3 B3 D#4
+C3 B3 E4 G4 D#5
+C3 E3 B3 G4 D#5
+C3 B3 D#4 E4 G4
+C3 E3 B3 D#4 G4
+C3 B3 E4 D#5 G5
+
+### 12 — Δ7b6
+C3 E3 G3 Ab3 B3
+C3 Ab3 E4 G4 B4
+C3 E3 Ab3 G4 B4
+C3 B3 Ab4 E4 G4
+C3 E3 B3 Ab4 G5
+C3 B3 E4 Ab4 G5
+C3 Ab3 E4 B4 G5
+
+### 13 — m7b6
+C3 Eb3 G3 Ab3 Bb3
+C3 Ab3 Eb4 G4 Bb4
+C3 Eb3 Ab3 G4 Bb4
+C3 Bb3 Ab4 Eb4 G4
+C3 Eb3 Bb3 Ab4 G5
+C3 Bb3 Eb4 Ab4 G5
+C3 Ab3 Eb4 Bb4 G5
+
+### 14 — 6/9
+C3 E3 G3 A3 D4
+C3 A3 E4 G4 D5
+C3 E3 A3 G4 D5
+C3 A3 D4 E4 G4
+C3 E3 A3 D4 G4
+C3 A3 E4 D5 G5
+C G D A E
+C G D E A
+
+### 15 — m6/9
+C3 Eb3 G3 A3 D4
+C3 A3 Eb4 G4 D5
+C3 Eb3 A3 G4 D5
+C3 A3 D4 Eb4 G4
+C3 Eb3 A3 D4 G4
+C3 A3 Eb4 D5 G5
+C3 G3 D4 Eb4 A4
+C3 G3 Eb4 A4 D5
+
+### 16 — ø9
+C3 Eb3 Gb3 Bb3 D4
+C3 Bb3 Eb4 Gb4 D5
+C3 Eb3 Bb3 Gb4 D5
+C3 Bb3 D4 Eb4 Gb4
+C3 Eb3 Bb3 D4 Gb4
+C3 Bb3 Eb4 D5 Gb5
+C3 Gb3 D4 Eb4 Bb4
+
+### 17 — Δ9#5
+C3 E3 G#3 B3 D4
+C3 B3 E4 G#4 D5
+C3 E3 B3 G#4 D5
+C3 B3 D4 E4 G#4
+C3 E3 B3 D4 G#4
+C3 B3 E4 D5 G#5
+C G# D E B
+C G# D B E
+
+### 18 — Δ7#5#9
+C3 E3 G#3 B3 D#4
+C3 B3 E4 G#4 D#5
+C3 E3 B3 G#4 D#5
+C3 B3 D#4 E4 G#4
+C3 E3 B3 D#4 G#4
+C3 B3 E4 D#5 G#5
+C G#3 D#4 E4 B4
+C3 G# E4 B4 D#5
+
+### 19 — 9sus4
+C3 F3 G3 Bb3 D4
+C3 Bb3 F4 G4 D5
+C3 F3 Bb3 G4 D5
+C3 Bb3 D4 F4 G4
+C3 F3 Bb3 D4 G4
+C3 Bb3 F4 D5 G5
+C3 G3 D4 F4 Bb4
+C3 G3 D4 Bb4 F5
+
+### 20 — 7sus4b9
+C3 F3 G3 Bb3 Db4
+C3 Bb3 F4 G4 Db5
+C3 F3 Bb3 G4 Db5
+C3 Bb3 Db4 F4 G4
+C3 F3 Bb3 Db4 G4
+C3 Bb3 F4 Db5 G5
+C3 G3 Db4 F4 Bb4
+C3 G3 Db4 Bb4 F5
+
+### 21 — 9#11 sans 5te
+C3 E3 F#3 Bb3 D4
+C3 Bb3 E4 F#4 D5
+C3 E3 Bb3 F#4 D5
+C3 Bb3 D4 E4 F#4
+C3 E3 Bb3 D4 F#4
+C3 Bb3 E4 D5 F#5
+C F#3 Bb3 E4 D5
+C Bb3 F#4 E5 D6
+
+### 22 — 7b9#11 sans 5te
+C3 E3 F#3 Bb3 Db4
+C3 Bb3 E4 F#4 Db5
+C3 E3 Bb3 F#4 Db5
+C3 Bb3 Db4 E4 F#4
+C3 E3 Bb3 Db4 F#4
+C3 Bb3 E4 Db5 F#5
+C3 E3 Bb3 Db4 F#4
+C3 Bb3 F#4 E5 Db6
+C3 F#3 Db4 E4 Bb4
+
+### 23 — Δ9#11 / Maj9#11 sans 5te
+C3 E3 F#3 B3 D4
+C3 B3 E4 F#4 D5
+C3 E3 B3 F#4 D5
+C3 B3 D4 E4 F#4
+C3 E3 B3 D4 F#4
+C3 B3 E4 D5 F#5
+
+### 24 — 7#9b13 sans 5te
+C3 E3 Ab3 Bb3 D#4
+C3 Bb3 E4 Ab4 D#5
+C3 E3 Bb3 Ab4 D#5
+C3 Bb3 D#4 E4 Ab4
+C3 E3 Bb3 D#4 Ab4
+C3 Bb3 E4 D#5 Ab5
+C3 Ab3 D#4 E4 Bb4
+C3 Ab3 E4 Bb4 D#5
+C3 Bb3 Ab4 E5 D#6
+
+### 25 — 7b9b13 sans 5te
+C3 E3 Ab3 Bb3 Db4
+C3 Bb3 E4 Ab4 Db5
+C3 E3 Bb3 Ab4 Db5
+C3 Bb3 Db4 E4 Ab4
+C3 E3 Bb3 Db4 Ab4
+C3 Bb3 E4 Db5 Ab5
+C3 Ab3 Db4 E4 Bb4
+C3 Ab3 E4 Bb4 Db5
+C3 Bb3 Ab4 E5 Db6
+
+### 26 — Maj13sus2
+C3 D3 G3 A3 B3
+C3 G3 A3 B3 D4
+C3 B3 D4 G4 A4
+C3 A3 D4 G4 B4
+C3 A3 D4 B4 G5
+C3 G3 D4 A4 B4
+C3 B3 G4 A4 D5
+C3 A3 B3 G4 D5
+C3 G3 D4 B4 A5
+
+### 27 — Maj13sus2#11
+C3 B3 D4 F#4 A4
+C3 F#3 A3 B3 D4
+C3 F#3 B3 D4 A4
+C3 B3 F#4 D5 A5
+C3 D4 F#4 A4 B4
+C3 F#3 D4 A4 B4
+C3 F#3 D4 B4 A5
+
+### 28 — Maj7sus2#11
+C3 G3 B3 D4 F#4
+C3 D3 G3 B3 F#4
+C3 G3 D4 B4 F#5
+C3 D4 F#4 G4 B4
+C3 G3 D4 F#4 B4
+C3 D3 G3 F#4 B4
+
+======================================================================
+POURQUOI 28 NATURES ET NON 34 ?
+======================================================================
+
+Le premier fichier de travail « 5 sons / 34 natures » mélangeait deux catégories :
+- les natures que nous voulions réellement conserver et développer comme accords à 5 sons ;
+- six natures de type 13 / accords complets dont l'identité harmonique devait finalement être conservée avec 6 sons ou davantage.
+
+Lors de la réouverture manuelle du chantier, les 6 natures suivantes ont donc été sorties de la liste des accords à 5 sons :
+13
+Δ13
+13b9
+13sus4
+13sus4b9
+7sus4b9b13
+
+Elles n'ont pas été supprimées du projet : elles ont simplement été basculées vers la phase 6/7 sons, où leurs formes complètes sont traitées.
+
+POURQUOI LE CHANTIER 5 SONS A-T-IL ÉTÉ ROUVERT ?
+
+Le fichier automatique précédent, malgré son nom « CORRECT », contenait des distributions erronées ou incohérentes avec les règles musicales validées ensuite.
+Nous avons donc décidé de ne plus l'utiliser comme autorité et de reprendre les natures une par une.
+
+Pour chacune des 28 natures retenues, nous avons repris les bases, vérifié les drops, corrigé les distributions problématiques, ajouté des voicings supplémentaires quand nécessaire, puis verrouillé la nature après validation manuelle.
+
+Le présent fichier est donc la nouvelle référence autoritaire pour la phase 5 sons.
+Il remplace le vieux fichier « 34 natures » pour tout ce qui concerne les voicings à 5 sons.
+
+TOTAL : 28 natures — 202 voicings validés.
+
+FIN

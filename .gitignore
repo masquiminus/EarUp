@@ -1,0 +1,32 @@
+# EarUp — à renommer en .gitignore à la racine du dépôt
+# (Windows cache les extensions : vérifier qu'il ne reste pas « .gitignore.txt »)
+
+# Système
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Node, si le banc d'essai tourne par npm
+node_modules/
+npm-debug.log*
+package-lock.json
+
+# Versions d'essai, livrées à la main et jamais déployées
+*-essai.html
+
+# Matière première : elle vit dans ..\brut\, jamais dans le dépôt
+*.sf2
+*.flac
+PianoMultiVel*
+PIano_pas_fort*
+piano.zip
+sons-*.zip
+
+# Exports locaux de scores et de réglages
+scores-*.json
+oreille-*.json
+earup-*.json
+
+# Sorties de sondes
+outils/sorties/
+*.log
